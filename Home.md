@@ -3,7 +3,8 @@
 ## Projekt zum Speichern und Auslesen von Daten aus einer SQL-Datenbank mittels AJAX
 
 * Daten sollen im Zusammenhang mit einer Karte dargestellt werden
-* Lifehaks werden mittels Fotos oder Video dargestellt werden
+* Lifehaks werden mittels Fotos oder Video dargestellt
+
 
 ## Daten
 
