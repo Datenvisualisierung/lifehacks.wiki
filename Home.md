@@ -21,4 +21,13 @@
 12. video1
 13. video2
 14. video3
-15. 
+15. Taglist
+
+## Technologien
+D3.js
+AJAX
+PHP
+mySQL
+HTML
+SASS
+Foundation
