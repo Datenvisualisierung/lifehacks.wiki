@@ -25,10 +25,11 @@
 15. Taglist
 
 ## Technologien
-D3.js
-AJAX
-PHP
-mySQL
-HTML
-SASS
-Foundation
+* D3.js
+* AJAX
+* PHP
+* mySQL
+* HTML
+* SASS
+* Foundation
+
